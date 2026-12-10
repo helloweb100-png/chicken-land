@@ -616,3 +616,14 @@ html.js:not(.nopin) .pin8 .lista8 li.on p{display:block}
   .cara{position:relative;inset:auto;transform:none;flex:0 0 var(--w);aspect-ratio:7/6;scroll-snap-align:center;backface-visibility:visible}
   .rayos,.anillo-txt,.rayos13{animation:none!important}
 }
+
+/* ---------- Botón «Contacto y redes» (lleva a #contacto) y puntos del paso 01 ---------- */
+.cta-fila{flex-wrap:wrap;gap:.8rem}
+.cta-par{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem}
+.et-t p.et-sub{max-width:34ch;color:#f1dfc3}
+.et-puntos{display:grid;gap:.55rem;margin-top:.3rem}
+.et-puntos li{position:relative;padding-left:1.6rem;max-width:40ch;font-size:.97rem;line-height:1.4;color:#f1dfc3}
+.et-puntos li::before{content:"✓";position:absolute;left:0;top:0;color:var(--oro);font-weight:800}
+.et-puntos b{color:var(--crema);font-weight:800}
+@media (min-width:1024px){.btn-solo-movil{display:none}}
+@media (min-width:1024px) and (max-width:1179px){.nav a[href="#contacto"]{display:none}}
